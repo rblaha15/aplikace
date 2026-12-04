@@ -8,7 +8,7 @@
 
 Součástí SEIR
 
-[Otevřít aplikaci](https://seir.regulus.cz){:target="_blank"}
+[Otevřít aplikaci](https://seir.regulus.cz/NK){:target="_blank"}
 
 ## Návrh TČ
 
