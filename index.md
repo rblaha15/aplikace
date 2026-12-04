@@ -2,27 +2,24 @@
 
 ## SEIR
 
-[Otevřít aplikaci](https://evidenceir.vercel.app){:target="_blank"}
+[Otevřít aplikaci](https://seir.regulus.cz){:target="_blank"}
 
-## Instalace
+## Dotazník
 
-Přes odkaz níže se dostanete na stránku s nejnovější verzí dané aplikace. Zde popojeďte kouse dolů a pod sekcí `Assets` najdete soubor ve formátu `NÁZEV-VERZE.apk`. Po kliknutí se vám soubor začne stahovat a po stažení ho stačí otevřít, čímž se začne instalovat.
+Součástí SEIR
 
-## ![ic_r](https://github.com/rblaha15/aplikace/assets/72446087/3e53ccfd-0f50-4d44-8676-3f96f861d5ad) Dotazník
+[Otevřít aplikaci](https://seir.regulus.cz){:target="_blank"}
 
-[Nejnovější verze](https://github.com/rblaha15/regulus-dotaznik/releases/latest)
+## Návrh TČ
 
-[Všechny verze](https://github.com/rblaha15/regulus-dotaznik/releases)
-
-## ![ic_launcher](https://github.com/rblaha15/aplikace/assets/72446087/f4399fcf-4651-4943-aa66-92923fecc406) Návrh TČ
-
-[Nejnovější verze](https://github.com/rblaha15/navrh-tc/releases/latest)
-
-[Všechny verze](https://github.com/rblaha15/navrh-tc/releases)
+[Otevřít aplikaci](https://www.regulus.cz/download/aplikace/navrh-tc/){:target="_blank"}
 
 
 ## Návrh expanzní nádoby
 
-[Nejnovější verze](https://github.com/rblaha15/navrh-expanzky/releases/latest)
+[Otevřít aplikaci](https://www.regulus.cz/download/aplikace/navrh-en/){:target="_blank"}
 
-[Všechny verze](https://github.com/rblaha15/navrh-expanzky/releases)
+
+## Kalkulačka TČ
+
+[Otevřít aplikaci](https://kalkulackatc.regulus.cz){:target="_blank"}
